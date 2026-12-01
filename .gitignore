@@ -1,0 +1,30 @@
+# MyST build outputs
+_build
+.ipynb_checkpoints
+
+# data and intermediate outputs
+tennet/data
+tennet/tmp/
+tennet/*.csv
+*.geojson
+*.nc
+*.tiff
+*.tif
+*.html
+*.png
+!tennet/logo*.png
+!tennet/pypsa-terminal.png
+!tennet/cvar-distribution.png
+*cleared.ipynb
+data
+!tennet/data/
+!tennet/data/phl-network.nc
+!tennet/data/time-series-sample.csv
+
+# local asset-generation utilities
+.local/
+
+# python
+.venv
+__pycache__
+.ruff_cache
