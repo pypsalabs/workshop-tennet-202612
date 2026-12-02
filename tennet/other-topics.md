@@ -94,4 +94,19 @@ There exists a wide spectrum of cost-effective renewable electricity system desi
 
 ## Modelling higher spatial granularity (~40 nodes instead of ~5 for Germany)
 
+PyPSA-Eur configuration:
+
+- [`clustering: cluster_network`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf) sets the number of nodes (`n_clusters`) and the algorithm. `kmeans` (default) groups substations by location, weighted by load. `hac` (hierarchical agglomerative clustering) groups connected substations with similar wind and solar conditions. The [rule documentation](https://pypsa-eur.readthedocs.io/en/latest/rules/grid/#cluster_network) shows example networks with 37 to 512 nodes.
+- [`clustering: focus_weights`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf) controls how the nodes are split between countries. By default, the split follows each country's share of load. With `DE: 0.8`, Germany receives 80% of all nodes.
+- [`clustering: mode: administrative`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf) clusters to administrative regions: countries (`level: 0`) or NUTS1 to NUTS3. The level can differ by country. For example, `level: 0` with `countries: {DE: 2}` keeps one node per country and resolves Germany into its 38 NUTS2 regions. It was introduced with the pull request [Cluster network by shapes (NUTS0, NUTS1, NUTS2, NUTS3, and ADM1)](https://github.com/PyPSA/pypsa-eur/pull/1502).
+- The level can also differ within a country: `countries: {DE: 1, DEA: 3}` resolves North Rhine-Westphalia at NUTS3 and the rest of Germany at NUTS1. See the pull requests [Allow subregional NUTS selection](https://github.com/PyPSA/pypsa-eur/pull/2146) (with example map) and [allow subregional NUTS levels in administrative clustering](https://github.com/PyPSA/pypsa-eur/pull/2320).
+- [`clustering: administrative: level: bz`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf) clusters to bidding zones. It was introduced with the pull request [Bidding zones representation + custom busmap](https://github.com/PyPSA/pypsa-eur/pull/1578).
+- [`clustering: mode: custom_busshapes`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf) clusters to user-defined regions from a GeoJSON file, e.g. TSO control areas.
+
+Studies on spatial resolution:
+
+- Frysztacki, M. M., Hörsch, J., Hagenmeyer, V., & Brown, T. (2021). [The strong effect of network resolution on electricity system models with high shares of wind and solar](https://doi.org/10.1016/j.apenergy.2021.116726). Applied Energy, 291, 116726. Between 37 and 1024 nodes, two effects compete: better siting of wind and solar lowers system costs by up to 10%, while grid bottlenecks raise them by up to 23%.
+- Frysztacki, M. M., Recht, G., & Brown, T. (2022). [A comparison of clustering methods for the spatial reduction of renewable electricity optimisation models of Europe](https://doi.org/10.1186/s42162-022-00187-7). Energy Informatics, 5, 4. All tested methods perform better than clustering by country borders, and hierarchical clustering gives better estimates than k-means on network coordinates.
+- Frysztacki, M. M., Hagenmeyer, V., & Brown, T. (2023). [Inverse methods: How feasible are spatially low-resolved capacity expansion modelling results when disaggregated at high spatial resolution?](https://doi.org/10.1016/j.energy.2023.128133). Energy, 281, 128133. When results from models of Europe with 100 to 200 regions are disaggregated and operated at high resolution, 3% to 7% of load is shed.
+
 ## Overview of major developments that were added to PyPSA in the last 2-3 years
