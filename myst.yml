@@ -21,16 +21,24 @@ project:
   - public/tennet
   - public/tennet/PyPSA-TenneT.pdf
   - public/tennet/PyPSA-Eur-TenneT.pdf
+  - public/tennet/PyPSA-AI-TenneT.pdf
+  # The sidebar follows the agenda in tennet/intro.md. "Day" entries are plain
+  # labels; workshop.css draws a line from each label along the pages below it.
   toc:
   - file: tennet/intro.md
   - file: tennet/setup.md
+  - title: Day 1
+    children: []
   - file: tennet/pypsa-ecosystem.md
-  - file: tennet/pypsa-eur-model.md
   - file: tennet/01-pypsa-intro.ipynb
   - file: tennet/02-pypsa-dispatch-problems.ipynb
   - file: tennet/03-pypsa-sectors-expansion.ipynb
-  - file: tennet/04-pypsa-scenarios.ipynb
-  - file: tennet/05-pypsa-stochastic.ipynb
+  - file: tennet/04-pypsa-stochastic.ipynb
+  - title: Day 2
+    children: []
+  - file: tennet/pypsa-eur-model.md
+  - file: tennet/other-topics.md
+  - file: tennet/pypsa-ai.md
   - file: tennet/annex-python.ipynb
   - file: tennet/annex-pandas.ipynb
 site:

@@ -18,13 +18,12 @@ European energy system model and data pipeline maintained at TU Berlin.
 
 ### What you will learn
 
-- **PyPSA fundamentals:** Data structures and fundamental components,
-	formulation of optimisation problems, results retrieval and visualisation
-- **Capacity expansion:**  Capacity planning problems with PyPSA
-- **Stochastic and risk-averse optimisation:** Handling uncertainty and risk management in energy system models
-- **Sector coupling:** Multi-carrier networks and energy conversion
-- **Other features:** Custom constraints, the statistics module, network explorer.
-- **PyPSA-Eur:** A tour through to the European energy system model workflow and data pipeline
+- **PyPSA fundamentals:** components and data structures, and how PyPSA formulates optimisation problems
+- **Dispatch, plots and statistics:** dispatch problems, custom constraints, plotting, statistics module
+- **Capacity expansion and sector coupling:** investment planning across electricity, hydrogen and heat sectors
+- **Stochastic and risk-averse optimisation:** planning under uncertainty and managing risk with CVaR
+- **PyPSA-Eur:** a tour of the European energy system model, its workflow and data pipeline
+- **AI for energy system modelling:** tools, tips and experience
 
 ## Proposed agenda
 
@@ -37,15 +36,15 @@ The topics below are a suggestion, and the timetable is preliminary.
 
 | Time | Session |
 |---|---|
-| 09:00–09:45 | **Introduction to the PyPSA ecosystem** |
+| 09:00–09:45 | **[Introduction to the PyPSA ecosystem](pypsa-ecosystem.md)** |
 | 09:45–10:00 | *Break* |
-| 10:00–11:00 | **Introduction: PyPSA & linopy** |
+| 10:00–11:00 | **[Introduction: PyPSA & linopy](01-pypsa-intro.ipynb)** |
 | 11:00–11:15 | *Break* |
-| 11:15–12:20 | **Modelling with PyPSA: Dispatch problems, Plots & Statistics** |
+| 11:15–12:20 | **[Modelling with PyPSA: Dispatch problems, Plots & Statistics](02-pypsa-dispatch-problems.ipynb)** |
 | 12:20–13:00 | *Lunch* |
-| 13:00–14:15 | **Modelling with PyPSA: Expansion Planning & Sector Coupling** |
+| 13:00–14:15 | **[Modelling with PyPSA: Expansion Planning & Sector Coupling](03-pypsa-sectors-expansion.ipynb)** |
 | 14:15–14:30 | *Break* |
-| 14:30–15:45 | **Modelling with PyPSA: Stochastic & Risk-Averse Optimization** |
+| 14:30–15:45 | **[Modelling with PyPSA: Stochastic & Risk-Averse Optimization](04-pypsa-stochastic.ipynb)** |
 | 15:45–16:00 | *Break* |
 | 16:00–17:00 | **Q&A and free discussion** |
 
@@ -58,11 +57,11 @@ The topics below are a suggestion, and the timetable is preliminary.
 
 | Time | Session |
 |---|---|
-| 09:00–10:30 | **PyPSA-Eur: model workflow and data pipeline** |
+| 09:00–10:30 | **[PyPSA-Eur: model workflow and data pipeline](pypsa-eur-model.md)** |
 | 10:30–10:45 | *Break* |
-| 10:45–11:45 | **Other custom topics suggested by the TenneT team** |
+| 10:45–11:45 | **[Other topics suggested by the TenneT team](other-topics.md)** |
 | 11:45–12:00 | *Break* |
-| 12:00–13:00 | **AI for energy system modelling: tools, tips and experience** |
+| 12:00–13:00 | **[AI for energy system modelling: tools, tips and experience](pypsa-ai.md)** |
 | 13:00–13:45 | *Lunch* |
 | From 13:45 | **Open-end Q&A and free discussion** |
 

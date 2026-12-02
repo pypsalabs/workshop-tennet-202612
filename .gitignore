@@ -18,7 +18,6 @@ tennet/*.csv
 *cleared.ipynb
 data
 !tennet/data/
-!tennet/data/phl-network.nc
 !tennet/data/time-series-sample.csv
 
 # local asset-generation utilities
