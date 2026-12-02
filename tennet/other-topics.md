@@ -122,3 +122,10 @@ Release notes:
 - [PyPSA Release Notes](https://docs.pypsa.org/latest/release-notes/) list all changes by version.
 - [What's new in PyPSA v1.0](https://docs.pypsa.org/latest/user-guide/v1-guide/) summarises the first stable release.
 - [PyPSA-Eur Release Notes](https://pypsa-eur.readthedocs.io/en/latest/release_notes/) list all changes to the European model.
+
+:::{iframe} ../pypsa-slides.pdf
+:width: 100%
+:title: PyPSA roadmap and recent developments slides
+
+Slide deck credit [fneum](https://github.com/fneum)
+:::

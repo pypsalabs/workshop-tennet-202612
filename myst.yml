@@ -22,6 +22,7 @@ project:
   - public/tennet/PyPSA-TenneT.pdf
   - public/tennet/PyPSA-Eur-TenneT.pdf
   - public/tennet/PyPSA-AI-TenneT.pdf
+  - public/tennet/pypsa-slides.pdf
   # The sidebar follows the agenda in tennet/intro.md. "Day" entries are plain
   # labels; workshop.css draws a line from each label along the pages below it.
   toc:
