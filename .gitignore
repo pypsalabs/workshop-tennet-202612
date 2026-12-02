@@ -16,6 +16,8 @@ tennet/*.csv
 !tennet/pypsa-terminal.png
 !tennet/cvar-distribution.png
 !tennet/weather-years-system-cost.png
+!tennet/adaptive-robust-optimisation.png
+!tennet/cost-of-self-sufficiency.png
 *cleared.ipynb
 data
 !tennet/data/
