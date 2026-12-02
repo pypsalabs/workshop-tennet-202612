@@ -3,11 +3,11 @@
 You do not need a local installation if you are using the workshop JupyterHub or Google Colab. For a local setup, first get a copy of the workshop repository by running:
 
 ```sh
-git clone https://github.com/pypsalabs/workshop-202612.git
+git clone https://github.com/pypsalabs/workshop-tennet-202612.git
 ```
 
 or by downloading the repository as a ZIP file (look for a green "Code" button
-at https://github.com/pypsalabs/workshop-202612) and extracting it to a local
+at https://github.com/pypsalabs/workshop-tennet-202612) and extracting it to a local
 folder.
 
 ## Using `pixi`

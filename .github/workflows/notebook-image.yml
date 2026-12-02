@@ -2,7 +2,7 @@
 # touch the VM - run "Hub reset" to make a new image live for users.
 #
 # ONE-TIME manual step after the first run: make the GHCR package
-# `workshop-202612-notebook` public (org -> Packages -> package -> settings ->
+# `workshop-tennet-202612-notebook` public (org -> Packages -> package -> settings ->
 # Change visibility) so the VM pulls it without credentials.
 name: Notebook image
 
@@ -35,7 +35,7 @@ jobs:
     - id: meta
       uses: docker/metadata-action@v5
       with:
-        images: ghcr.io/pypsalabs/workshop-202612-notebook
+        images: ghcr.io/pypsalabs/workshop-tennet-202612-notebook
         tags: |
           type=raw,value=latest
           type=sha

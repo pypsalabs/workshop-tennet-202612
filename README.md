@@ -6,7 +6,7 @@ Materials for a hands-on energy system modelling workshop at
 
 The materials are published as a [Jupyter Book 2](https://jupyterbook.org)
 (MyST) website at
-[pypsalabs.github.io/workshop-202612](https://pypsalabs.github.io/workshop-202612/).
+[pypsalabs.github.io/workshop-tennet-202612](https://pypsalabs.github.io/workshop-tennet-202612/).
 
 ## Usage
 

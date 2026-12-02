@@ -8,7 +8,7 @@ project:
   license: CC-BY-4.0
   open_access: true
   copyright: "2026"
-  github: pypsalabs/workshop-202612
+  github: pypsalabs/workshop-tennet-202612
   settings:
     output_matplotlib_strings: remove
   # Slide-deck PDFs, copied verbatim into the built site (dev server and HTML
