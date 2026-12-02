@@ -15,6 +15,7 @@ tennet/*.csv
 !tennet/logo*.png
 !tennet/pypsa-terminal.png
 !tennet/cvar-distribution.png
+!tennet/weather-years-system-cost.png
 *cleared.ipynb
 data
 !tennet/data/
