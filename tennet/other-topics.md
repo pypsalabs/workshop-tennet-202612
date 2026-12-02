@@ -92,7 +92,7 @@ Neumann, F., & Brown, T. (2023). [Broad ranges of investment configurations for 
 
 There exists a wide spectrum of cost-effective renewable electricity system designs that are robust to uncertain technology cost projections.
 
-## Modelling higher spatial granularity (~40 nodes instead of ~5 for Germany)
+## Spatial resolution and network clustering
 
 PyPSA-Eur configuration:
 
@@ -109,4 +109,16 @@ Studies on spatial resolution:
 - Frysztacki, M. M., Recht, G., & Brown, T. (2022). [A comparison of clustering methods for the spatial reduction of renewable electricity optimisation models of Europe](https://doi.org/10.1186/s42162-022-00187-7). Energy Informatics, 5, 4. All tested methods perform better than clustering by country borders, and hierarchical clustering gives better estimates than k-means on network coordinates.
 - Frysztacki, M. M., Hagenmeyer, V., & Brown, T. (2023). [Inverse methods: How feasible are spatially low-resolved capacity expansion modelling results when disaggregated at high spatial resolution?](https://doi.org/10.1016/j.energy.2023.128133). Energy, 281, 128133. When results from models of Europe with 100 to 200 regions are disaggregated and operated at high resolution, 3% to 7% of load is shed.
 
-## Overview of major developments that were added to PyPSA in the last 2-3 years
+## PyPSA roadmap and recent developments
+
+Roadmap:
+
+- [PyPSA Roadmap](https://pypsa.org/roadmap) lists the planned features and a timeline of shipped features back to the first commit in 2015.
+- [PyPSA - Roadmap](https://github.com/orgs/PyPSA/projects/15) is the project board on GitHub. It tracks the issues and pull requests behind the roadmap with their status and priority.
+- [PyPSA User Survey 2026](https://pypsa.org/survey) helps to decide what is built next. It is open until 20 December 2026.
+
+Release notes:
+
+- [PyPSA Release Notes](https://docs.pypsa.org/latest/release-notes/) list all changes by version.
+- [What's new in PyPSA v1.0](https://docs.pypsa.org/latest/user-guide/v1-guide/) summarises the first stable release.
+- [PyPSA-Eur Release Notes](https://pypsa-eur.readthedocs.io/en/latest/release_notes/) list all changes to the European model.
