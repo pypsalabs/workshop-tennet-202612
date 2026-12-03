@@ -53,4 +53,8 @@ This workshop is created using the open-source
 
 ## License
 
-Code and notebooks are licensed under MIT (see `LICENSE`); textual content is CC-BY-4.0.
+The workshop materials (text, notebooks, figures and slides) are licensed under
+[CC BY 4.0](LICENSES/CC-BY-4.0.txt); code, configuration and infrastructure
+under [MIT](LICENSES/MIT.txt). Third-party materials keep their original licences. The licence and copyright
+holder of every file are declared in `REUSE.toml`, following the
+[REUSE specification](https://reuse.software/).

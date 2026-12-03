@@ -1,0 +1,5 @@
+All rights reserved.
+
+This file is not covered by the open licences of this repository. Reuse or
+redistribution requires permission from the copyright holder named in
+REUSE.toml.

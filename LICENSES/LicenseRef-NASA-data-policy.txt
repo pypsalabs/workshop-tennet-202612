@@ -1,0 +1,4 @@
+NASA Earth Science Data and Information Policy
+
+The data is distributed under the policy named in the header of the data file:
+https://science.nasa.gov/earth-science/earth-science-data/data-information-policy
