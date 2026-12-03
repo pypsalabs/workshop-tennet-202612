@@ -25,9 +25,7 @@ European energy system model and data pipeline maintained at TU Berlin.
 - **PyPSA-Eur:** a tour of the European energy system model, its workflow and data pipeline
 - **AI for energy system modelling:** tools, tips and experience
 
-## Proposed agenda
-
-The topics below are a suggestion, and the timetable is preliminary.
+## Agenda
 
 :::{div}
 :class: workshop-agenda-day
@@ -44,7 +42,7 @@ The topics below are a suggestion, and the timetable is preliminary.
 | 12:20–13:00 | *Lunch* |
 | 13:00–14:15 | **[Modelling with PyPSA: Expansion Planning & Sector Coupling](03-pypsa-sectors-expansion.ipynb)** |
 | 14:15–14:30 | *Break* |
-| 14:30–15:45 | **[Modelling with PyPSA: Stochastic & Risk-Averse Optimization](04-pypsa-stochastic.ipynb)** |
+| 14:30–15:45 | **[Modelling with PyPSA: Stochastic & Risk-Averse Optimisation](04-pypsa-stochastic.ipynb)** |
 | 15:45–16:00 | *Break* |
 | 16:00–17:00 | **Q&A and free discussion** |
 
@@ -91,7 +89,7 @@ Your files are saved between the two workshop days. Use the same hub and the sam
 
 ### Google Colab (fallback)
 
-No hub access? You can also run the notebooks in [Google Colab](https://colab.research.google.com/): on any notebook page, click **🚀 Open this notebook in Google Colab** (a Google account is required). On Colab you install the packages yourself, as noted at the top of each notebook.
+No hub access? You can also run the notebooks in [Google Colab](https://colab.research.google.com/): on any notebook page, follow the **Google Colab** link in the note at the top (a Google account is required). On Colab you install the packages yourself, as noted at the top of each notebook.
 
 ### Local installation
 

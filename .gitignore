@@ -21,7 +21,6 @@ tennet/*.csv
 *cleared.ipynb
 data
 !tennet/data/
-!tennet/data/time-series-sample.csv
 
 # local asset-generation utilities
 .local/
