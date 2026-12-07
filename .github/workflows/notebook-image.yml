@@ -1,5 +1,5 @@
-# Builds the single-user notebook image and pushes it to GHCR. It does NOT
-# touch the VM - run "Hub reset" to make a new image live for users.
+# Builds the single-user notebook image and pushes it to GHCR. Users get it on
+# their next server start (Stop All on /hub/admin to force it).
 #
 # ONE-TIME manual step after the first run: make the GHCR package
 # `workshop-tennet-202612-notebook` public (org -> Packages -> package -> settings ->
@@ -11,7 +11,6 @@ on:
     branches: [main]
     paths:
     - docker/**
-    - tennet/**
     - pixi.toml
     - pixi.lock
   workflow_dispatch:

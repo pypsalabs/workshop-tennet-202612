@@ -21,10 +21,7 @@ COPY --from=build /entrypoint.sh /entrypoint.sh
 COPY --from=build /activate.sh /etc/profile.d/pixi.sh
 COPY docker/jupyter_server_config.py /etc/jupyter/jupyter_server_config.py
 RUN useradd -m -u 1000 -s /bin/bash jovyan && mkdir -p /home/jovyan/work
-# Bake only the workshop notebooks (+ the one image a notebook embeds). Docker
-# copies these into a fresh per-user volume on first mount, so each participant's
-# workspace starts with just the notebooks - no repo scaffolding, no git.
-COPY tennet/*.ipynb tennet/cvar-distribution.png /home/jovyan/work/
+# No notebooks baked in: the hub runs gitpuller on each server start.
 RUN chown -R jovyan:jovyan /home/jovyan
 # PATH fallback for non-login shells; profile.d handles full activation for login shells.
 ENV PATH=/app/.pixi/envs/image/bin:$PATH

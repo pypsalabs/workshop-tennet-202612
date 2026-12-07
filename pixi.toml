@@ -32,6 +32,7 @@ jupyter-book = ">=2"
 # Extra packages only the single-user Docker image needs.
 [feature.image.pypi-dependencies]
 jupyterhub = "*"   # provides jupyterhub-singleuser; pypi build avoids the node/proxy conda dep
+nbgitpuller = "*"  # the hub pulls the workshop repo into ~/work on each server start
 
 [environments]
 default = { solve-group = "default" }
