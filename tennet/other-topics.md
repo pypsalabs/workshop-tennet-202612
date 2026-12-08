@@ -32,6 +32,12 @@ PyPSA:
 - [Network Collection](https://docs.pypsa.org/latest/user-guide/collection/) compares several solved networks, e.g. one per weather year, with joint statistics and plots.
 - [Time Series Aggregation](https://docs.pypsa.org/latest/examples/time-series-aggregation/) compares ways to reduce the number of time steps, which helps to keep multi-year models solvable. PyPSA-Eur exposes them in [`clustering: temporal`](https://pypsa-eur.readthedocs.io/en/latest/configuration/#clustering_cf).
 
+:::{figure} time-series-aggregation.png
+:alt: Multi-panel comparison of segmentation and averaging against an hourly sector-coupled model: system cost, solving time and memory by aggregation level, cost and capacity differences by technology, storage filling levels, and electricity balances in a winter and a summer week.
+
+Time series aggregation compared with an hourly sector-coupled model. Figure credit [fneum](https://github.com/fneum).
+:::
+
 Good to know:
 
 - Several weather years can be considered in different ways, for example: one model per year (a sensitivity analysis with different capacities per year), one model spanning all years (one set of capacities) or a stochastic model (one set of capacities that minimises investment cost plus the expected operating cost across weather years).

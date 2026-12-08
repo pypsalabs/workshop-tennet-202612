@@ -18,6 +18,7 @@ tennet/*.csv
 !tennet/weather-years-system-cost.png
 !tennet/adaptive-robust-optimisation.png
 !tennet/cost-of-self-sufficiency.png
+!tennet/time-series-aggregation.png
 *cleared.ipynb
 data
 !tennet/data/
